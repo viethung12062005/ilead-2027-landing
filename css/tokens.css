@@ -1,0 +1,67 @@
+/* ILEAD 2027 design tokens — AIESEC in Vietnam Brand Communication Guideline 2026.
+   Editorial dark conference canvas + crisp light-paper registration & checkout surfaces. */
+:root {
+  /* Official AIESEC palette */
+  --aiesec-blue: #037EF3;
+  --aiesec-yellow: #FFC845;
+  --aiesec-orange: #F48924;
+  --aiesec-red: #F85A40;
+  --aiesec-teal: #0CB9C1;
+  --aiesec-green: #00C16E;
+  --aiesec-purple: #7552CC;
+  --grey-900: #52565E;
+  --grey-300: #CACCD1;
+  --grey-100: #F3F4F7;
+
+  /* ILEAD 2027 architectural navy */
+  --navy-950: #030926;
+  --navy-900: #040C30;
+  --navy-850: #081442;
+  --navy-800: #0C1B54;
+
+  /* Dark editorial tokens */
+  --bg: var(--navy-900);
+  --bg-deep: var(--navy-950);
+  --surface: var(--navy-850);
+  --surface-strong: var(--navy-800);
+  --line: rgba(255, 255, 255, .13);
+  --line-strong: rgba(255, 255, 255, .24);
+  --text: var(--grey-100);
+  --muted: var(--grey-300);
+  --accent: var(--aiesec-yellow);
+  --accent-2: var(--aiesec-orange);
+  --action: var(--aiesec-blue);
+  --danger: var(--aiesec-red);
+  --on-accent: var(--navy-950);
+
+  /* Crisp light-paper tokens (Registration & Checkout — Stripe / Luma standard) */
+  --paper: #FFF5D9;
+  --paper-soft: #FBEAB9;
+  --paper-line: #E8D7A4;
+  --paper-line-strong: #C9B06A;
+  --ink: var(--navy-900);
+  --ink-muted: var(--grey-900);
+
+  /* Editorial Typography: Fraunces (display serif) + Be Vietnam Pro (UI/body) + IBM Plex Mono (codes/data) */
+  --font-main: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --step--1: clamp(.82rem, .8rem + .08vw, .88rem);
+  --step-0: clamp(.98rem, .95rem + .15vw, 1.05rem);
+  --step-1: clamp(1.2rem, 1.1rem + .45vw, 1.48rem);
+  --step-2: clamp(1.65rem, 1.35rem + 1.1vw, 2.35rem);
+  --step-hero: clamp(2.4rem, 1.3rem + 4.4vw, 4.5rem);
+
+  /* 8pt spacing rhythm & crisp radii (no exaggerated bubbles or neon glows) */
+  --s-1: 8px; --s-2: 12px; --s-3: 16px; --s-4: 24px; --s-5: 40px; --s-6: 64px;
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(2, 8, 38, .25);
+  --shadow-modal: 0 24px 64px rgba(2, 8, 38, .55);
+
+  /* Motion: restrained, crisp */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur-1: 140ms; --dur-2: 220ms; --dur-3: 420ms;
+
+  --header-h: 68px;
+  --band-h: 120px;
+}

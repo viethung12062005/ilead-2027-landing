@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ILEAD 2027 | National Conference</title>
+  <meta name="description" content="ILEAD 2027, the national conference of AIESEC in Vietnam: agenda, speakers, merchandise and registration." />
+  <meta name="theme-color" content="#040C30" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet" href="css/tokens.css?v=8" />
+  <link rel="stylesheet" href="css/styles.css?v=17" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" data-tab="overview" aria-label="AIESEC in Vietnam, ILEAD 2027 home">
+      <img src="assets/aiesec-logo.png" alt="AIESEC" width="147" height="30" />
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="#home" data-tab="overview">Home</a>
+      <a href="#conference" data-tab="conference">Conference</a>
+      <a href="#vietnam" data-tab="vietnam">About Vietnam</a>
+      <a href="#venue" data-tab="venue">Venue</a>
+      <a href="#fees" data-tab="fees">Fees</a>
+      <a href="#merch" data-tab="merch">Merch</a>
+      <a href="#register" data-tab="register" class="cta">Register</a>
+      <button class="cart-btn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HOME: short landing -->
+    <section class="tab" id="tab-overview">
+      <div class="hero" id="top">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">National Conference</p>
+            <p class="hero-sub" id="heroSub"></p>
+            <div class="hero-meta"><span id="heroDates"></span><span id="heroVenue"></span></div>
+            <div class="hero-actions">
+              <a class="btn primary" href="#register">Register now</a>
+              <a class="btn ghost" href="#agenda">View agenda</a>
+            </div>
+            <div class="event-count" id="eventCount" aria-live="polite" hidden></div>
+          </div>
+          <h1 class="hero-logo"><img src="assets/ilead2027-logo.png" alt="ILEAD 2027" width="1100" height="716" /></h1>
+        </div>
+      </div>
+      <div class="band" role="presentation"></div>
+      <div class="wrap">
+        <section class="facts reveal" id="facts" aria-label="Key facts"></section>
+        <section class="section reveal">
+          <p class="kicker">Explore</p>
+          <h2>Everything you need to know</h2>
+          <div class="teasers" id="teasers"></div>
+        </section>
+      </div>
+      <section class="final-cta">
+        <div class="final-inner">
+          <h2>Ready to join ILEAD 2027?</h2>
+          <p>Secure your place and be part of the national conference.</p>
+          <a class="btn primary" href="#register">Register now</a>
+        </div>
+      </section>
+    </section>
+
+    <!-- CONFERENCE -->
+    <section class="tab" id="tab-conference">
+      <header class="page-head"><div class="wrap-head"><p class="kicker">The conference</p><h1 class="page-title">About ILEAD 2027</h1></div></header>
+      <div class="wrap">
+        <section class="section">
+          <div class="split">
+            <div id="aboutText" class="prose"></div>
+            <ul class="why" id="whyList"></ul>
+          </div>
+          <p class="muted"><strong>Who is it for:</strong> <span id="whoText"></span></p>
+        </section>
+        <section class="section" id="speakers">
+          <p class="kicker">Speakers</p>
+          <h2>Voices on stage</h2>
+          <div class="carousel">
+            <button class="car-btn" id="carPrev" aria-label="Previous">‹</button>
+            <div class="car-track" id="speakerTrack"></div>
+            <button class="car-btn" id="carNext" aria-label="Next">›</button>
+          </div>
+        </section>
+        <section class="section" id="agenda">
+          <p class="kicker">The journey</p>
+          <h2>Conference agenda</h2>
+          <div class="chips" id="agendaDays" role="tablist"></div>
+          <div id="agendaBody" class="timeline"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- VIETNAM: fixed photo slideshow behind the page; solid editorial blocks slide over it -->
+    <section class="tab" id="tab-vietnam">
+      <div class="vn-backdrop" aria-hidden="true">
+        <figure class="vn-slide is-active" style="--tx:-3%;--ty:2%"><img src="assets/vietnam/vn-trang-an.jpg" alt="" width="1920" height="1226" fetchpriority="high" decoding="async" /></figure>
+        <figure class="vn-slide" style="--tx:3%;--ty:-2%"><img src="assets/vietnam/vn-flag-tower.jpg" alt="" width="2200" height="1375" loading="lazy" decoding="async" /></figure>
+        <figure class="vn-slide" style="--tx:-2%;--ty:-3%"><img src="assets/vietnam/vn-sa-pa.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async" /></figure>
+        <figure class="vn-slide" style="--tx:3%;--ty:3%"><img src="assets/vietnam/vn-huc-bridge.jpg" alt="" width="2200" height="1378" loading="lazy" decoding="async" /></figure>
+        <figure class="vn-slide" style="--tx:-3%;--ty:0%"><img src="assets/vietnam/vn-hoan-kiem.jpg" alt="" width="1920" height="1280" loading="lazy" decoding="async" /></figure>
+      </div>
+      <header class="page-head vn-hero" id="vnHero">
+        <div class="wrap-head vn-top">
+          <p class="kicker">Destination</p>
+          <h1 class="page-title">About <em>Vietnam</em></h1>
+          <p class="vn-lede">A first look at the country that hosts you.</p>
+        </div>
+      </header>
+
+      <div class="vn-sheet vn-paper">
+        <div class="vn-inner vn-intro-grid">
+          <p class="kicker vn-kick">The country at a glance</p>
+          <p class="vn-lead vn-reveal" id="vnLead"></p>
+          <div class="vn-side vn-reveal">
+            <div class="vn-stats" id="vnStats"></div>
+            <div class="prose" id="vnIntro"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vn-window" aria-label="Photo of northern Vietnam">
+        <p class="vn-quote vn-reveal" id="vnQuote"></p>
+      </div>
+
+      <div class="vn-sheet vn-ink">
+        <div class="vn-inner">
+          <p class="kicker">Heritage, food, craft and people</p>
+          <div class="vn-rows" id="vnHighlights"></div>
+        </div>
+      </div>
+
+      <a class="vn-next" href="#venue">
+        <span class="vn-next-in">
+          <span class="vn-next-k">Next</span>
+          <b>The venue</b>
+          <span class="vn-next-t">Where to go, how to arrive, and where to stay.</span>
+        </span>
+        <i aria-hidden="true">→</i>
+      </a>
+    </section>
+
+    <!-- VENUE -->
+    <section class="tab" id="tab-venue">
+      <header class="page-head"><div class="wrap-head"><p class="kicker">Where to go</p><h1 class="page-title">The venue</h1></div></header>
+      <div class="wrap">
+        <section class="section">
+          <div class="split">
+            <div class="prose" id="venueText"></div>
+            <div class="map-ph" role="img" aria-label="Venue map placeholder"><span>Map coming soon</span></div>
+          </div>
+          <div class="highlights" id="venueInfo"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- FEES -->
+    <section class="tab" id="tab-fees">
+      <header class="page-head"><div class="wrap-head"><p class="kicker">Fees</p><h1 class="page-title">Packages and payment</h1></div></header>
+      <div class="wrap">
+        <div class="split fees-split">
+          <div class="card"><h3>Packages</h3><table class="table" id="feePackages"></table>
+            <a class="btn primary" href="#register">Register now</a></div>
+          <div class="card"><h3>Registration timeline</h3><table class="table" id="feeTimeline"></table></div>
+        </div>
+        <div class="card"><h3>How payment works</h3><ol id="feeSteps"></ol></div>
+        <div class="policies">
+          <details><summary>Late payment</summary><p id="feeLate"></p></details>
+          <details><summary>Cancellation</summary><p id="feeCancel"></p></details>
+          <details><summary>Delegate substitution</summary><p id="feeSub"></p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- MERCH -->
+    <section class="tab" id="tab-merch">
+      <header class="page-head"><div class="wrap-head"><p class="kicker">Merchandise</p><h1 class="page-title">Official merchandise</h1></div></header>
+      <div class="wrap">
+        <div class="promo" id="promo">
+          <h3>Free gift promotion</h3>
+          <p class="muted">Buy a deal and unlock a free gift. One gift per order, limited slots.</p>
+          <div class="countdown" id="countdown" aria-live="polite"></div>
+          <div class="deals" id="deals"></div>
+        </div>
+        <p class="muted">Pick items, review your cart and pay by bank transfer (QR). Merchandise is delivered onsite at the conference.</p>
+        <div class="grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- REGISTER -->
+    <section class="tab" id="tab-register">
+      <header class="page-head"><div class="wrap-head"><p class="kicker">Join us</p><h1 class="page-title">Registration</h1></div></header>
+      <div class="wrap">
+        <div id="gate" class="gate-grid">
+          <div class="card gate-card">
+            <p class="gate-eyebrow">Domestic</p>
+            <h3>Vietnam delegate</h3>
+            <p class="muted">For AIESEC in Vietnam members. Pay via VietQR bank transfer.</p>
+            <button type="button" class="btn primary" id="gateMember">Continue as Vietnam delegate</button>
+          </div>
+          <div class="card gate-card">
+            <p class="gate-eyebrow">Global</p>
+            <h3>International delegate</h3>
+            <p class="muted">For invited international delegates. Pay via Card or Stripe Link.</p>
+            <button type="button" class="btn ghost" id="gateIntl">Continue as International delegate</button>
+          </div>
+          <p class="muted" id="closedNote" hidden>Registration is closed.</p>
+        </div>
+
+        <form id="regForm" class="card std-form reg-shell" hidden novalidate>
+          <aside class="reg-rail" aria-label="Registration steps">
+            <ol class="reg-steps" id="regSteps">
+              <li data-s="1"><b>1</b><span>Welcome</span></li>
+              <li data-s="2"><b>2</b><span>Consent</span></li>
+              <li data-s="3"><b>3</b><span>Personal info</span></li>
+              <li data-s="4"><b>4</b><span>Package</span></li>
+              <li data-s="5"><b>5</b><span>Preferences</span></li>
+              <li data-s="6"><b>6</b><span>Payment</span></li>
+            </ol>
+          </aside>
+          <div class="reg-body">
+            <div class="wiz-head">
+              <span class="wiz-step" id="regStepText"></span>
+              <span class="wiz-title" id="regStepTitle"></span>
+            </div>
+            <div class="progress"><div class="progress-fill" id="regFill"></div></div>
+
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <fieldset data-step="1" data-title="Welcome">
+            <legend>Welcome to ILEAD 2027</legend>
+            <p class="muted">This form takes about 5 minutes. Please fill in all fields in English. Your progress is saved automatically while you complete it.</p>
+          </fieldset>
+
+          <fieldset data-step="2" data-title="Consent" hidden>
+            <legend>Data &amp; conference policy</legend>
+            <p class="muted">Your details are used solely to organise your participation, accommodation, and check-in at ILEAD 2027.</p>
+            <div class="field">
+              <label class="check-row"><input type="checkbox" name="consent" value="yes" required /><span>I have read and agree to the conference terms and data policy <em class="req">*</em></span></label>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="3" data-title="Personal information" hidden>
+            <legend>Personal information</legend>
+            <div class="field">
+              <label for="r-name">Full name <em class="req">*</em></label>
+              <input id="r-name" name="full_name" autocomplete="name" placeholder="e.g. Nguyen Minh Anh" required />
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="r-dob">Date of birth <em class="req">*</em></label>
+                <input id="r-dob" type="date" name="date_of_birth" autocomplete="bday" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="r-gender">Gender <em class="req">*</em></label>
+                <select id="r-gender" name="gender" required>
+                  <option value="">Select…</option>
+                  <option>Female</option>
+                  <option>Male</option>
+                  <option>Prefer not to say</option>
+                </select>
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="r-phone">Phone number <em class="req">*</em></label>
+                <input id="r-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+84 901 234 567" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="r-email">Email address <em class="req">*</em></label>
+                <input id="r-email" type="email" name="email" autocomplete="email" placeholder="name@email.com" required />
+                <span class="hint">Confirmation will be sent here.</span>
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="r-entity">Committee / local entity <em class="req">*</em></label>
+                <input id="r-entity" name="entity" placeholder="e.g. AIESEC in HCMC" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="r-role">Current function / role <span class="opt">Optional</span></label>
+                <input id="r-role" name="role" placeholder="e.g. Member, Marketing" />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="regSize">T-shirt size <em class="req">*</em></label>
+                <select name="tshirt_size" required id="regSize"></select>
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="r-social">Social profile <span class="opt">Optional</span></label>
+                <input id="r-social" name="social_link" type="url" placeholder="https://facebook.com/username" />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="r-photo">Personal photo <span class="opt">Optional · max 3 MB</span></label>
+              <input id="r-photo" type="file" name="photo" accept="image/*" />
+            </div>
+          </fieldset>
+
+          <fieldset data-step="4" data-title="Package" hidden>
+            <legend>Package &amp; expectations</legend>
+            <div class="field">
+              <label for="regPackage">Delegate package <em class="req">*</em></label>
+              <select name="package" id="regPackage" required></select>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="r-why">Why do you want to attend? <em class="req">*</em></label>
+              <textarea id="r-why" name="why_attend" rows="4" placeholder="Share what you hope to learn or experience at ILEAD 2027" required></textarea>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="r-contrib">How would you like to contribute? <span class="opt">Optional</span></label>
+              <textarea id="r-contrib" name="contribution" rows="3" placeholder="Optional"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="5" data-title="Preferences" hidden>
+            <legend>Logistics &amp; preferences</legend>
+            <div class="field">
+              <label for="r-food">Food preference <em class="req">*</em></label>
+              <select id="r-food" name="food_preference" required>
+                <option value="">Select…</option>
+                <option>No restriction</option>
+                <option>Vegetarian</option>
+                <option>Vegan</option>
+                <option>Halal</option>
+                <option>Other</option>
+              </select>
+              <span class="field-err" aria-live="polite"></span>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="r-arr">Expected arrival <span class="opt">Optional</span></label>
+                <input id="r-arr" type="datetime-local" name="arrival" />
+              </div>
+              <div class="field">
+                <label for="r-dep">Expected departure <span class="opt">Optional</span></label>
+                <input id="r-dep" type="datetime-local" name="departure" />
+              </div>
+            </div>
+            <div class="field">
+              <label class="check-row"><input type="checkbox" name="vat_invoice" id="r-vat-toggle" value="yes" /><span>I need a VAT invoice</span></label>
+            </div>
+            <div class="field" id="r-vat-wrap" hidden>
+              <label for="r-vat">VAT details</label>
+              <textarea id="r-vat" name="vat_information" rows="2" placeholder="Company name, tax code, and billing address"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="6" data-title="Payment" hidden>
+            <legend>Payment method</legend>
+            <div class="reg-summary" id="regSummary"></div>
+            <div class="pm-grid" role="radiogroup" aria-label="Payment method">
+              <label class="pm-card">
+                <input type="radio" name="payment_method" value="vietqr" checked />
+                <span class="pm-body">
+                  <span class="pm-top"><strong>Bank Transfer</strong><span class="pm-tag">VietQR</span></span>
+                  <span class="pm-desc">Techcombank · Instant confirmation</span>
+                </span>
+              </label>
+              <label class="pm-card">
+                <input type="radio" name="payment_method" value="card" />
+                <span class="pm-body">
+                  <span class="pm-top"><strong>Card &amp; Link</strong><span class="pm-tag intl">USD</span></span>
+                  <span class="pm-desc">Visa, Mastercard, Amex &amp; Stripe Link</span>
+                </span>
+              </label>
+            </div>
+            <div class="field">
+              <label for="r-msg">Note for the organising team <span class="opt">Optional</span></label>
+              <textarea id="r-msg" name="message" rows="3" placeholder="Anything else we should know?"></textarea>
+            </div>
+          </fieldset>
+
+            <p class="error" id="regError" role="alert"></p>
+            <div class="form-nav">
+              <button type="button" class="btn ghost" id="regBack">Back</button>
+              <button type="button" class="btn primary" id="regNext">Next</button>
+            </div>
+          </div>
+        </form>
+
+        <div id="regDone" class="card" hidden>
+          <h3>Payment</h3>
+          <p id="regDoneText" class="muted" hidden></p>
+          <div id="regPayPanel"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="band thin" role="presentation"></div>
+    <div class="foot-inner">
+      <p>Contact: <a id="mailOc"></a> · Finance: <a id="mailFin"></a> · <a id="ig" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="muted">ILEAD 2027 · AIESEC in Vietnam</p>
+      <p class="muted demo-note">Demo preview: dates, venue, speakers and prices are placeholders.</p>
+    </div>
+  </footer>
+
+  <!-- Option modal (size picker) -->
+  <div class="modal" id="optModal" hidden>
+    <div class="modal-box">
+      <h3 id="optTitle"></h3>
+      <div id="optBody"></div>
+      <p class="muted" id="optSummary"></p>
+      <div class="form-nav"><button class="btn ghost" data-close>Cancel</button><button class="btn primary" id="optAdd">Add to cart</button></div>
+    </div>
+  </div>
+
+  <!-- Cart modal -->
+  <div class="modal" id="cartModal" hidden>
+    <div class="modal-box">
+      <h3>Your cart</h3>
+      <div id="cartBody"></div>
+      <div class="form-nav"><button class="btn ghost" data-close>Close</button><button class="btn primary" id="toCheckout">Checkout</button></div>
+    </div>
+  </div>
+
+  <!-- Checkout modal (clean 2-step split checkout) -->
+  <div class="modal" id="checkoutModal" hidden>
+    <div class="modal-box checkout-shell">
+      <div class="co-head">
+        <h3>Checkout</h3>
+        <div class="co-steps" aria-label="Checkout progress">
+          <span class="co-step active" id="coStep1"><b>1</b> Details</span>
+          <span class="co-step-sep" aria-hidden="true"></span>
+          <span class="co-step" id="coStep2"><b>2</b> Payment</span>
+        </div>
+        <button type="button" class="co-x" data-close aria-label="Close">×</button>
+      </div>
+
+      <div class="co-grid">
+        <aside class="co-summary" aria-label="Order summary">
+          <p class="co-sum-label">Summary</p>
+          <div id="coSummaryLines" class="co-lines"></div>
+          <div class="co-divider"></div>
+          <div class="co-sum-row co-sum-total"><span>Total</span><strong id="coTotal"></strong></div>
+          <p class="co-usd-est muted" id="coUsdEst" hidden></p>
+        </aside>
+
+        <div class="co-main">
+          <form id="checkoutForm" class="std-form" novalidate>
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <p class="co-sec-label">Contact</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="c-name">Full name <em class="req">*</em></label>
+                <input id="c-name" name="full_name" autocomplete="name" placeholder="Nguyen Minh Anh" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="c-email">Email <em class="req">*</em></label>
+                <input id="c-email" type="email" name="email" autocomplete="email" placeholder="name@email.com" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="c-phone">Phone <em class="req">*</em></label>
+                <input id="c-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="+84 901 234 567" required />
+                <span class="field-err" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="c-entity">Committee / entity <span class="opt">Optional</span></label>
+                <input id="c-entity" name="entity" placeholder="e.g. AIESEC in HCMC" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="c-note">Delivery note <span class="opt">Optional</span></label>
+              <textarea id="c-note" name="note" rows="2" placeholder="Optional note for onsite pickup"></textarea>
+            </div>
+
+            <p class="co-sec-label">Payment method</p>
+            <div class="pm-grid" role="radiogroup" aria-label="Payment method">
+              <label class="pm-card">
+                <input type="radio" name="payment_method" value="vietqr" checked />
+                <span class="pm-body">
+                  <span class="pm-top"><strong>Bank Transfer</strong><span class="pm-tag">VietQR</span></span>
+                  <span class="pm-desc">Techcombank · Instant confirmation</span>
+                </span>
+              </label>
+              <label class="pm-card">
+                <input type="radio" name="payment_method" value="card" />
+                <span class="pm-body">
+                  <span class="pm-top"><strong>Card &amp; Link</strong><span class="pm-tag intl">USD</span></span>
+                  <span class="pm-desc">Visa, Mastercard, Amex &amp; Stripe Link</span>
+                </span>
+              </label>
+            </div>
+
+            <p class="error" id="coError" role="alert"></p>
+            <div class="form-nav">
+              <button type="button" class="btn ghost" data-close>Back</button>
+              <button type="submit" class="btn primary" id="coSubmit">Continue to payment</button>
+            </div>
+          </form>
+
+          <div id="checkoutPayWrap" hidden>
+            <div id="checkoutPayPanel"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="mobile-cta" id="mobileCta" href="#register">Register now</a>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/config.js?v=14"></script>
+  <script src="js/util.js?v=7"></script>
+  <script src="js/app.js?v=10"></script>
+  <script src="js/shop.js?v=7"></script>
+  <script src="js/register.js?v=7"></script>
+  <script src="js/vn-hero.js?v=4"></script>
+</body>
+</html>
